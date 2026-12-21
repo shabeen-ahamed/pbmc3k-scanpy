@@ -1,7 +1,16 @@
+# Intermediate analysis checkpoints
+write/
+
+# Optional local copies of the original 10x matrix download
 data/filtered_gene_bc_matrices/
 data/*.tar.gz
-write/*.h5ad
+
+# Jupyter / Python caches
 .ipynb_checkpoints/
 __pycache__/
-.cache/
 *.pyc
+.cache/
+
+# Local environments
+.venv/
+env/
