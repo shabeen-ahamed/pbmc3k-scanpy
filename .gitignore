@@ -1,0 +1,7 @@
+data/filtered_gene_bc_matrices/
+data/*.tar.gz
+write/*.h5ad
+.ipynb_checkpoints/
+__pycache__/
+.cache/
+*.pyc

@@ -1,0 +1,4 @@
+- Dataset: 3k PBMCs from a Healthy Donor (10x Genomics, v1.1.0, hg19)
+- Official URL: https://10xgenomics.com
+- Downloaded via: scanpy.datasets.pbmc3k() on 2026-12-21
+- Shape: 2,700 barcodes (cells) x 32,738 genes
