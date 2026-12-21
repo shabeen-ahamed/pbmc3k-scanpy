@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
-# Reproducible Linux / WSL environment setup for PBMC 3k single-cell analysis
+# Create the conda environment for the PBMC 3k single-cell analysis.
+# Run from the repository root:  bash scripts/00_setup_environment.sh
+set -euo pipefail
 
-mkdir -p ~/projects/pbmc3k-scanpy/{data,notebooks,scripts,results/figures,results/tables,write}
-cd ~/projects/pbmc3k-scanpy
+cd "$(dirname "$0")/.."
+conda env create -f environment.yml
 
-conda create -n sc-pbmc3k -c conda-forge python=3.12 scanpy python-igraph leidenalg matplotlib pandas jupyter seaborn scikit-learn -y
-conda activate sc-pbmc3k
-pip install liana
+echo
+echo "Environment created. Activate it with:  conda activate sc-pbmc3k"
+echo "Then run:  python scripts/01_pbmc3k_scanpy.py"
+echo "      or:  jupyter notebook notebooks/01_pbmc3k_scanpy.ipynb"

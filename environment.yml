@@ -1,16 +1,23 @@
 name: sc-pbmc3k
 channels:
   - conda-forge
-  - bioconda
-  - defaults
 dependencies:
-  - leidenalg
-  - pandas
-  - scikit-learn
-  - scanpy
-  - jupyter
-  - seaborn
-  - python-igraph
   - python=3.12
-  - matplotlib
-prefix: /home/shabeen/miniconda3/envs/sc-pbmc3k
+  - pip
+  - pip:
+      - scanpy==1.12.6
+      - anndata==0.13.5
+      - liana==2.1.2
+      - leidenalg==0.12.0
+      - igraph==1.0.0
+      - scikit-learn==1.10.0
+      - pandas==3.1.2
+      - numpy==2.5.5
+      - scipy==1.18.1
+      - umap-learn==0.6.1
+      - matplotlib==3.11.2
+      - seaborn==0.13.2
+      - h5py==3.16.0
+      - ipykernel==7.4.0
+      - jupyter
+      - nbconvert
